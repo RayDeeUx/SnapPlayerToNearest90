@@ -1,4 +1,6 @@
 # SnapPlayerToNearest90 Changelog
+## v1.0.6
+- It has come to my attention that the same someone being extra pedantic and granular and literate in C++ cannot view the repository anymore.
 ## v1.0.5
 - It has come to my attention that the same someone being extra pedantic and granular has a valid bug report to bring to me for the first time.
 ## v1.0.4
