@@ -1,4 +1,6 @@
 # SnapPlayerToNearest90 Changelog
+## v1.0.7
+- It has come to my attention that the same someone being extra pedantic and granular and literate in C++ and cannot view the repository has not shared their opinions on whether 2.2091 as a game update was a net negative.
 ## v1.0.6
 - It has come to my attention that the same someone being extra pedantic and granular and literate in C++ cannot view the repository anymore.
 ## v1.0.5
